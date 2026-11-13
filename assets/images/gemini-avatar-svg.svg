@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" fill="none">
+  <!-- Dış Daire Çerçeve (Hafif Gri-Mavi Ton) -->
+  <circle cx="20" cy="20" r="19" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.5" />
+  
+  <!-- Kullanıcı Kafa Silüeti -->
+  <circle cx="20" cy="15" r="6" fill="#64748B" />
+  
+  <!-- Kullanıcı Omuz Silüeti -->
+  <path d="M9.5 32.5C11.2 27.5 15.2 24.5 20 24.5C24.8 24.5 28.8 27.5 30.5 32.5" stroke="#64748B" stroke-width="3" stroke-linecap="round" />
+</svg>

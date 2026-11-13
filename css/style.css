@@ -1,0 +1,336 @@
+/* ========================================
+   1. GENERAL SETTINGS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0B1120;
+    color: #E2E8F0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   2. HEADER
+======================================== */
+
+.site-header {
+    background-color: #111827;
+    height: 75px;
+    padding: 0 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+
+    border-bottom: 1px solid #293449;
+}
+
+/* Logo */
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+/* Header actions */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Notification button */
+.notification-button {
+    background-color: #1E293B;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.notification-button img {
+    width: 22px;
+    height: 22px;
+}
+
+/* User avatar */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* ========================================
+   3. DASHBOARD LAYOUT
+======================================== */
+
+.dashboard {
+    display: flex;
+    min-height: calc(100vh - 75px);
+}
+
+/* Sidebar */
+.dashboard aside {
+    width: 240px;
+    flex-shrink: 0;
+    height: calc(100vh - 75px);
+
+    position: sticky;
+    top: 75px;
+
+    background-color: #111827;
+    padding: 30px 20px;
+    border-right: 1px solid #293449;
+}
+
+/* Navigation list */
+.main-navigation ul {
+    list-style: none;
+}
+
+.main-navigation li {
+    margin-bottom: 12px;
+}
+
+/* Navigation links */
+.main-navigation a {
+    display: block;
+    color: #94A3B8;
+    text-decoration: none;
+    padding: 13px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-navigation a:hover {
+    background-color: #293449;
+    color: #A78BFA;
+}
+
+
+/* ========================================
+   4. MAIN CONTENT
+======================================== */
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+}
+
+
+/* ========================================
+   5. WELCOME SECTION
+======================================== */
+
+.welcome-section {
+    background-color: #1E293B;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #334155;
+}
+
+.welcome-section h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #94A3B8;
+    margin-bottom: 20px;
+}
+
+.welcome-section a {
+    display: inline-block;
+    background-color: #8B5CF6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.welcome-section a:hover {
+    background-color: #7C3AED;
+}
+
+
+/* ========================================
+   6. STATISTICS SECTION
+======================================== */
+
+.statistics-section {
+    margin-bottom: 30px;
+}
+
+.statistics-section h2 {
+    margin-bottom: 20px;
+}
+
+/* Statistics container */
+.statistics-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Statistics cards */
+.stat-card {
+    background-color: #1E293B;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    border-color: #8B5CF6;
+    transform: translateY(-4px);
+}
+
+.stat-card h3 {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    color: #A78BFA;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   7. ACTIVE GOALS, ACTIVITIES AND COMMUNITY
+======================================== */
+
+.active-goals-section,
+.recent-activities-section,
+.community-preview-section {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+}
+
+/* Section headings */
+.active-goals-section h2,
+.recent-activities-section h2,
+.community-preview-section h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+/* Lists */
+.goals-list,
+.activities-list {
+    list-style: none;
+}
+
+.goals-list li,
+.activities-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid #334155;
+    color: #CBD5E1;
+}
+
+
+/* ========================================
+   8. COMMUNITY POST
+======================================== */
+
+.community-post {
+    background-color: #273449;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.community-post h3 {
+    color: #A78BFA;
+    margin-bottom: 10px;
+}
+
+.community-post p {
+    color: #CBD5E1;
+}
+
+
+/* ========================================
+   9. FOOTER
+======================================== */
+
+.site-footer {
+    background-color: #111827;
+    color: #94A3B8;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #293449;
+}
+
+
+/* ========================================
+   10. RESPONSIVE DESIGN
+======================================== */
+
+/* Tablet */
+@media (max-width: 1000px) {
+
+    .statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard aside {
+        width: 190px;
+    }
+
+    .dashboard-main {
+        padding: 25px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 0 15px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .dashboard aside {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .main-navigation ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .main-navigation li {
+        margin: 0;
+    }
+
+    .dashboard-main {
+        padding: 15px;
+    }
+
+    .statistics-container {
+        grid-template-columns: 1fr;
+    }
+}
