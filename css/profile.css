@@ -1,0 +1,285 @@
+/* ========================================
+   PROFILE PAGE
+======================================== */
+
+/* Profile Header */
+.profile-header {
+    margin-bottom: 30px;
+}
+
+.profile-header h1 {
+    color: #E2E8F0;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.profile-header p {
+    color: #94A3B8;
+    font-size: 15px;
+}
+
+
+/* Profile Information */
+.profile-information {
+    background-color: #1E293B;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    border: 1px solid #334155;
+}
+
+.profile-cover {
+    height: 150px;
+    background: linear-gradient(135deg, #6D28D9, #312E81);
+}
+
+.profile-details {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 0 30px 30px;
+}
+
+.profile-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #1E293B;
+    margin-top: -50px;
+    background-color: #334155;
+}
+
+.profile-user-info {
+    padding-top: 20px;
+}
+
+.profile-user-info h2 {
+    color: #E2E8F0;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.profile-user-info p {
+    color: #CBD5E1;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.profile-join-date {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+
+/* Section Headings */
+.profile-statistics h2,
+.profile-interests h2,
+.profile-goals h2,
+.edit-profile-section h2 {
+    color: #E2E8F0;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* Profile Statistics */
+.profile-statistics {
+    margin-bottom: 30px;
+}
+
+.profile-statistics-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.profile-stat-card {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+}
+
+.profile-stat-card h3 {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.profile-stat-card p {
+    color: #A78BFA;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* Profile Interests */
+.profile-interests {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.interest-tag {
+    display: inline-block;
+    background-color: rgba(139, 92, 246, 0.15);
+    color: #C4B5FD;
+    border: 1px solid rgba(139, 92, 246, 0.3);
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.interest-tag:hover {
+    background-color: #8B5CF6;
+    color: white;
+}
+
+
+/* Personal Goals */
+.profile-goals {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.profile-goal-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.profile-goal-list li {
+    color: #CBD5E1;
+    font-size: 14px;
+    padding: 13px 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.profile-goal-list li:last-child {
+    border-bottom: none;
+}
+
+
+/* Edit Profile */
+.edit-profile-section {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.edit-profile-section .form-label {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.edit-profile-section .form-control {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border: 1px solid #334155;
+    padding: 12px;
+}
+
+.edit-profile-section .form-control:focus {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.edit-profile-section .form-control::placeholder {
+    color: #64748B;
+}
+
+.save-profile-button {
+    background-color: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.save-profile-button:hover {
+    background-color: #7C3AED;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 900px) {
+
+    .profile-statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .profile-header h1 {
+        font-size: 26px;
+    }
+
+    .profile-details {
+        gap: 15px;
+        padding: 0 20px 25px;
+    }
+
+    .profile-avatar {
+        width: 90px;
+        height: 90px;
+    }
+
+    .profile-user-info h2 {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .profile-statistics-container {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-details {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .profile-avatar {
+        margin-top: -45px;
+    }
+
+    .profile-user-info {
+        padding-top: 0;
+    }
+
+    .profile-interests,
+    .profile-goals,
+    .edit-profile-section {
+        padding: 20px;
+    }
+
+}

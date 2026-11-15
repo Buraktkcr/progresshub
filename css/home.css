@@ -8,10 +8,15 @@
     box-sizing: border-box;
 }
 
+html {
+    overflow-y: scroll;
+}
+
 body {
     background-color: #0B1120;
     color: #E2E8F0;
     font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
 
 
@@ -20,38 +25,44 @@ body {
 ======================================== */
 
 .site-header {
-    background-color: #111827;
+    width: 100%;
     height: 75px;
     padding: 0 35px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
     position: sticky;
     top: 0;
-
+    z-index: 1000;
+    background-color: #111827;
     border-bottom: 1px solid #293449;
 }
 
 /* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
 .logo img {
+    display: block;
     width: 150px;
     height: auto;
 }
 
-/* Header actions */
+/* Header Actions */
 .header-actions {
     display: flex;
     align-items: center;
     gap: 20px;
+    flex-shrink: 0;
 }
 
-/* Notification button */
+/* Notification */
 .notification-button {
-    background-color: #1E293B;
+    background: none;
     border: none;
-    padding: 10px;
-    border-radius: 8px;
     cursor: pointer;
 }
 
@@ -60,10 +71,19 @@ body {
     height: 22px;
 }
 
-/* User avatar */
+/* User Avatar */
 .avatar {
-    width: 40px;
-    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+}
+
+.avatar-img {
+    width: 45px;
+    height: 45px;
     border-radius: 50%;
     object-fit: cover;
 }
@@ -75,35 +95,55 @@ body {
 
 .dashboard {
     display: flex;
+    width: 100%;
     min-height: calc(100vh - 75px);
+    align-items: stretch;
 }
 
 /* Sidebar */
 .dashboard aside {
-    width: 240px;
-    flex-shrink: 0;
-    height: calc(100vh - 75px);
+    width: 200px;
+    min-width: 200px;
+    flex: 0 0 200px;
 
     position: sticky;
     top: 75px;
 
+    height: calc(100vh - 75px);
+    align-self: flex-start;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
     background-color: #111827;
-    padding: 30px 20px;
     border-right: 1px solid #293449;
+    z-index: 10;
 }
 
-/* Navigation list */
+
+/* ========================================
+   4. NAVIGATION
+======================================== */
+
+.main-navigation {
+    width: 100%;
+    padding: 20px 12px;
+}
+
 .main-navigation ul {
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .main-navigation li {
+    width: 100%;
     margin-bottom: 12px;
 }
 
-/* Navigation links */
 .main-navigation a {
     display: block;
+    width: 100%;
     color: #94A3B8;
     text-decoration: none;
     padding: 13px 15px;
@@ -116,20 +156,25 @@ body {
     color: #A78BFA;
 }
 
+.main-navigation a[aria-current="page"] {
+    background-color: #293449;
+    color: #A78BFA;
+}
+
 
 /* ========================================
-   4. MAIN CONTENT
+   5. MAIN CONTENT
 ======================================== */
 
 .dashboard-main {
-    flex: 1;
+    flex: 1 1 0;
     min-width: 0;
     padding: 35px;
 }
 
 
 /* ========================================
-   5. WELCOME SECTION
+   6. WELCOME SECTION
 ======================================== */
 
 .welcome-section {
@@ -166,7 +211,7 @@ body {
 
 
 /* ========================================
-   6. STATISTICS SECTION
+   7. STATISTICS SECTION
 ======================================== */
 
 .statistics-section {
@@ -177,15 +222,16 @@ body {
     margin-bottom: 20px;
 }
 
-/* Statistics container */
+/* Statistics Container */
 .statistics-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
 }
 
-/* Statistics cards */
+/* Statistics Cards */
 .stat-card {
+    min-width: 0;
     background-color: #1E293B;
     padding: 22px;
     border-radius: 12px;
@@ -208,11 +254,12 @@ body {
     color: #A78BFA;
     font-size: 24px;
     font-weight: bold;
+    margin: 0;
 }
 
 
 /* ========================================
-   7. ACTIVE GOALS, ACTIVITIES AND COMMUNITY
+   8. ACTIVE GOALS, ACTIVITIES AND COMMUNITY
 ======================================== */
 
 .active-goals-section,
@@ -225,7 +272,7 @@ body {
     border: 1px solid #334155;
 }
 
-/* Section headings */
+/* Section Headings */
 .active-goals-section h2,
 .recent-activities-section h2,
 .community-preview-section h2 {
@@ -237,6 +284,8 @@ body {
 .goals-list,
 .activities-list {
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .goals-list li,
@@ -246,9 +295,14 @@ body {
     color: #CBD5E1;
 }
 
+.goals-list li:last-child,
+.activities-list li:last-child {
+    border-bottom: none;
+}
+
 
 /* ========================================
-   8. COMMUNITY POST
+   9. COMMUNITY POST
 ======================================== */
 
 .community-post {
@@ -264,14 +318,16 @@ body {
 
 .community-post p {
     color: #CBD5E1;
+    margin: 0;
 }
 
 
 /* ========================================
-   9. FOOTER
+   10. FOOTER
 ======================================== */
 
 .site-footer {
+    width: 100%;
     background-color: #111827;
     color: #94A3B8;
     text-align: center;
@@ -279,25 +335,26 @@ body {
     border-top: 1px solid #293449;
 }
 
+.site-footer p {
+    margin: 0;
+}
+
 
 /* ========================================
-   10. RESPONSIVE DESIGN
+   11. RESPONSIVE DESIGN
 ======================================== */
 
 /* Tablet */
 @media (max-width: 1000px) {
 
     .statistics-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .dashboard aside {
-        width: 190px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .dashboard-main {
         padding: 25px;
     }
+
 }
 
 /* Mobile */
@@ -307,30 +364,56 @@ body {
         padding: 0 15px;
     }
 
+    .logo img {
+        width: 125px;
+    }
+
     .dashboard {
         flex-direction: column;
     }
 
     .dashboard aside {
+        position: relative;
+        top: auto;
         width: 100%;
+        min-width: 0;
+        height: auto;
+        flex: none;
+        overflow: visible;
+        border-right: none;
+        border-bottom: 1px solid #293449;
+    }
+
+    .main-navigation {
         padding: 10px;
+        overflow-x: auto;
     }
 
     .main-navigation ul {
         display: flex;
-        flex-wrap: wrap;
         gap: 5px;
+        width: max-content;
     }
 
     .main-navigation li {
+        width: auto;
         margin: 0;
+        flex-shrink: 0;
+    }
+
+    .main-navigation a {
+        white-space: nowrap;
+        padding: 10px 12px;
+        font-size: 16px
     }
 
     .dashboard-main {
+        width: 100%;
         padding: 15px;
     }
 
     .statistics-container {
         grid-template-columns: 1fr;
     }
+
 }

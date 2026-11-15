@@ -1,0 +1,422 @@
+/* ==============================
+   GENERAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.site-header {
+    width: 100%;
+    height: 75px;
+    padding: 0 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #111827;
+    border-bottom: 1px solid #263244;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.avatar img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ==============================
+   DASHBOARD LAYOUT
+============================== */
+
+.dashboard {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 75px);
+    align-items: stretch;
+}
+
+/* ==============================
+   SIDEBAR
+============================== */
+
+.dashboard aside {
+    width: 200px;
+    min-width: 200px;
+    flex: 0 0 200px;
+    height: calc(100vh - 75px);
+    position: sticky;
+    top: 75px;
+    align-self: flex-start;
+    overflow-y: auto;
+    overflow-x: hidden;
+    background-color: #111827;
+    border-right: 1px solid #263244;
+}
+
+.main-navigation {
+    padding: 20px 12px;
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.main-navigation li {
+    width: 100%;
+}
+
+.main-navigation a {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 8px;
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.main-navigation a:hover {
+    background-color: #263449;
+    color: #ffffff;
+}
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.dashboard-main {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 35px;
+}
+
+/* ==============================
+   COMMUNITY HEADER
+============================== */
+
+.community-header {
+    margin-bottom: 30px;
+}
+
+.community-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.community-header p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* ==============================
+   CREATE POST
+============================== */
+
+.create-post-section {
+    background-color: #1e293b;
+    padding: 25px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    margin-bottom: 35px;
+}
+
+.post-input-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.post-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.post-input-container textarea {
+    flex: 1;
+    min-width: 0;
+    min-height: 100px;
+    resize: vertical;
+    padding: 15px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    outline: none;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 15px;
+}
+
+.post-input-container textarea:focus {
+    border-color: #6366f1;
+}
+
+.post-input-container textarea::placeholder {
+    color: #94a3b8;
+}
+
+.post-form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    padding-left: 60px;
+}
+
+.character-limit {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.publish-button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    background-color: #6366f1;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.publish-button:hover {
+    background-color: #4f46e5;
+}
+
+/* ==============================
+   COMMUNITY FEED
+============================== */
+
+.community-feed {
+    margin-bottom: 30px;
+}
+
+.community-feed h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.feed-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ==============================
+   COMMUNITY POST
+============================== */
+
+.community-post {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.post-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.post-user-info img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-user-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.post-date {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.post-category {
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: #312e81;
+    color: #c7d2fe;
+    font-size: 12px;
+}
+
+.post-body {
+    color: #e2e8f0;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.post-activity {
+    padding: 12px 15px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    background-color: #0f172a;
+    color: #a5b4fc;
+    font-size: 14px;
+}
+
+/* ==============================
+   POST ACTIONS
+============================== */
+
+.post-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid #334155;
+    padding-top: 15px;
+}
+
+.like-button,
+.comment-button {
+    border: none;
+    background: none;
+    color: #94a3b8;
+    font-size: 14px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.like-button:hover,
+.comment-button:hover {
+    color: #a5b4fc;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.site-footer {
+    padding: 20px;
+    text-align: center;
+    color: #94a3b8;
+    border-top: 1px solid #263244;
+    font-size: 13px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 1000px) {
+    .dashboard-main {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header {
+        padding: 0 15px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .dashboard aside {
+        position: relative;
+        top: auto;
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        flex: none;
+        overflow: visible;
+    }
+
+    .main-navigation {
+        padding: 10px;
+        overflow-x: auto;
+    }
+
+    .main-navigation ul {
+        flex-direction: row;
+        width: max-content;
+    }
+
+    .main-navigation a {
+        white-space: nowrap;
+    }
+
+    .dashboard-main {
+        padding: 20px 15px;
+    }
+
+    .create-post-section {
+        padding: 15px;
+    }
+
+    .post-form-footer {
+        padding-left: 0;
+    }
+
+    .post-header {
+        align-items: flex-start;
+    }
+
+    .community-post {
+        padding: 16px;
+    }
+}

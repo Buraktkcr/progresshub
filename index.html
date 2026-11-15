@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ProgressHub | Dashboard</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/home.css">
 </head>
 
 <body>
@@ -15,10 +16,10 @@
         </a>
         <div class="header-actions">
 
-            <button class="notification-button" aria-label="View notifications" type="button">
-                <img src="assets/images/gemini-notification-svg.svg" alt="notification-svg">
-            </button>
-            <img src="assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+            <span class="avatar">
+                <img class="avatar-img rounded-circle object-fit-cover" src="https://github.com/mdo.png" alt="mdo"
+                    width="45" height="45">
+            </span>
         </div>
     </header>
     <div class="dashboard">
@@ -105,13 +106,11 @@
             </section>
         </main>
     </div>
-
     <footer class="site-footer">
-        <p>
+        <p class=".fs-xs text">
             &copy; 2026 ProgressHub. All rights reserved.
         </p>
     </footer>
-
 
 
 </body>

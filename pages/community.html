@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProgressHub | Community</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/community.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">
+            <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
+        </a>
+
+        <div class="header-actions">
+            <button class="notification-button" type="button" aria-label="View notifications">
+                <img src="../assets/images/gemini-notification-svg.svg" alt="">
+            </button>
+
+            <img src="../assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+        </div>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="focus.html">Focus</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="progress.html">Progress</a></li>
+                    <li><a href="community.html" aria-current="page">Community</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Community Header -->
+            <section class="community-header">
+                <h1>Community</h1>
+                <p>Share your journey, connect with others and grow together.</p>
+            </section>
+
+            <!-- Create Post -->
+            <section class="create-post-section">
+
+                <h2>Share Your Progress</h2>
+
+                <form id="post-form">
+
+                    <div class="post-input-container">
+
+                        <img src="../assets/images/gemini-avatar-svg.svg" alt="Your Avatar" class="post-avatar">
+
+                        <textarea id="post-content" class="form-control"
+                            placeholder="What have you been working on today?" rows="3" maxlength="500"
+                            required></textarea>
+
+                    </div>
+
+                    <div class="post-form-footer">
+
+                        <span class="character-limit">
+                            Maximum 500 characters
+                        </span>
+
+                        <button type="submit" class="publish-button">
+                            Publish Post
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <!-- Community Feed -->
+            <section class="community-feed">
+
+                <h2>Recent Posts</h2>
+
+                <div class="feed-container" id="feed-container">
+
+                    <!-- Post 1 -->
+                    <article class="community-post">
+
+                        <div class="post-header">
+
+                            <div class="post-user-info">
+                                <img src="https://i.pravatar.cc/100?img=12" alt="Alex profile picture"
+                                    class="post-avatar">
+
+                                <div>
+                                    <h3>Alex Morgan</h3>
+                                    <span class="post-date">2 hours ago</span>
+                                </div>
+                            </div>
+
+                            <span class="post-category">Programming</span>
+
+                        </div>
+
+                        <div class="post-body">
+                            <p>
+                                Just completed a 2-hour Deep Work session!
+                                Finally understood JavaScript closures.
+                                Consistency really makes a difference.
+                            </p>
+                        </div>
+
+                        <div class="post-activity">
+                            <span>Focus Session</span>
+                            <strong>120 minutes</strong>
+                        </div>
+
+                        <div class="post-actions">
+
+                            <button type="button" class="like-button">
+                                Like <span>12</span>
+                            </button>
+
+                            <button type="button" class="comment-button">
+                                Comment
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Post 2 -->
+                    <article class="community-post">
+
+                        <div class="post-header">
+
+                            <div class="post-user-info">
+                                <img src="https://i.pravatar.cc/100?img=47" alt="Sarah profile picture"
+                                    class="post-avatar">
+
+                                <div>
+                                    <h3>Sarah Johnson</h3>
+                                    <span class="post-date">5 hours ago</span>
+                                </div>
+                            </div>
+
+                            <span class="post-category">Reading</span>
+
+                        </div>
+
+                        <div class="post-body">
+                            <p>
+                                Finished reading 30 pages today.
+                                Small steps every day lead to big results!
+                            </p>
+                        </div>
+
+                        <div class="post-activity">
+                            <span>Reading Session</span>
+                            <strong>45 minutes</strong>
+                        </div>
+
+                        <div class="post-actions">
+
+                            <button type="button" class="like-button">
+                                Like <span>8</span>
+                            </button>
+
+                            <button type="button" class="comment-button">
+                                Comment
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Post 3 -->
+                    <article class="community-post">
+
+                        <div class="post-header">
+
+                            <div class="post-user-info">
+                                <img src="https://i.pravatar.cc/100?img=33" alt="David profile picture"
+                                    class="post-avatar">
+
+                                <div>
+                                    <h3>David Wilson</h3>
+                                    <span class="post-date">Yesterday</span>
+                                </div>
+                            </div>
+
+                            <span class="post-category">Language Learning</span>
+
+                        </div>
+
+                        <div class="post-body">
+                            <p>
+                                Practiced English speaking for 40 minutes today.
+                                Feeling more confident with every session!
+                            </p>
+                        </div>
+
+                        <div class="post-activity">
+                            <span>English Practice</span>
+                            <strong>40 minutes</strong>
+                        </div>
+
+                        <div class="post-actions">
+
+                            <button type="button" class="like-button">
+                                Like <span>15</span>
+                            </button>
+
+                            <button type="button" class="comment-button">
+                                Comment
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 ProgressHub. All rights reserved.</p>
+    </footer>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

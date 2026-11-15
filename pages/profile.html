@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProgressHub | Profile</title>
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/profile.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">
+            <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
+        </a>
+
+        <div class="header-actions">
+            <button class="notification-button" type="button" aria-label="View notifications">
+                <img src="../assets/images/gemini-notification-svg.svg" alt="">
+            </button>
+
+            <img src="../assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+        </div>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="focus.html">Focus</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="progress.html">Progress</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="profile.html" aria-current="page">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Profile Header -->
+            <section class="profile-header">
+                <h1>My Profile</h1>
+                <p>Manage your profile and showcase your personal growth.</p>
+            </section>
+
+            <!-- Profile Information -->
+            <section class="profile-information">
+
+                <div class="profile-cover"></div>
+
+                <div class="profile-details">
+
+                    <img src="../assets/images/gemini-avatar-svg.svg" alt="User profile picture" class="profile-avatar">
+
+                    <div class="profile-user-info">
+                        <h2 id="profile-name">Burak</h2>
+                        <p id="profile-bio">
+                            Learning, growing and improving every day.
+                        </p>
+                        <span class="profile-join-date">
+                            Member since 2026
+                        </span>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Profile Statistics -->
+            <section class="profile-statistics">
+
+                <h2>My Statistics</h2>
+
+                <div class="profile-statistics-container">
+
+                    <article class="profile-stat-card">
+                        <h3>Total Focus Time</h3>
+                        <p id="profile-focus-time">0 Hours</p>
+                    </article>
+
+                    <article class="profile-stat-card">
+                        <h3>Completed Goals</h3>
+                        <p id="profile-completed-goals">0</p>
+                    </article>
+
+                    <article class="profile-stat-card">
+                        <h3>Focus Sessions</h3>
+                        <p id="profile-sessions">0</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Interests -->
+            <section class="profile-interests">
+
+                <h2>My Interests</h2>
+
+                <div class="interest-list">
+                    <span class="interest-tag">Programming</span>
+                    <span class="interest-tag">English</span>
+                    <span class="interest-tag">Reading</span>
+                    <span class="interest-tag">Music</span>
+                    <span class="interest-tag">Fitness</span>
+                </div>
+
+            </section>
+
+            <!-- Personal Goals -->
+            <section class="profile-goals">
+
+                <h2>Personal Goals</h2>
+
+                <ul class="profile-goal-list">
+                    <li>Become a better software developer</li>
+                    <li>Improve English communication skills</li>
+                    <li>Read more books</li>
+                    <li>Build consistent daily habits</li>
+                </ul>
+
+            </section>
+
+            <!-- Edit Profile -->
+            <section class="edit-profile-section">
+
+                <h2>Edit Profile</h2>
+
+                <form id="profile-form">
+
+                    <div class="mb-3">
+                        <label for="username" class="form-label">
+                            Username
+                        </label>
+
+                        <input type="text" id="username" class="form-control" value="Burak" maxlength="30" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="user-bio" class="form-label">
+                            About Me
+                        </label>
+
+                        <textarea id="user-bio" class="form-control" rows="3" maxlength="200"
+                            placeholder="Tell us something about yourself...">Learning, growing and improving every day.</textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="user-interests" class="form-label">
+                            Interests
+                        </label>
+
+                        <input type="text" id="user-interests" class="form-control"
+                            placeholder="e.g. Programming, Music, Reading">
+                    </div>
+
+                    <button type="submit" class="save-profile-button">
+                        Save Changes
+                    </button>
+
+                </form>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 ProgressHub. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

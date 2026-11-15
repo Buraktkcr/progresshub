@@ -1,0 +1,295 @@
+/* ========================================
+   GOALS PAGE
+======================================== */
+
+/* Goals Header */
+.goals-header {
+    margin-bottom: 30px;
+}
+
+.goals-header h1 {
+    color: #E2E8F0;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.goals-header p {
+    color: #94A3B8;
+    font-size: 15px;
+}
+
+
+/* Section Headings */
+.goal-summary h2,
+.create-goal-section h2,
+.active-goals h2,
+.completed-goals h2 {
+    color: #E2E8F0;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* Goal Summary */
+.goal-summary {
+    margin-bottom: 30px;
+}
+
+.goal-summary-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.goal-summary-card {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.goal-summary-card h3 {
+    color: #94A3B8;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.goal-summary-card p {
+    color: #A78BFA;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* Create Goal Form */
+.create-goal-section {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.create-goal-section .form-label {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.create-goal-section .form-control,
+.create-goal-section .form-select {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border: 1px solid #334155;
+    padding: 12px;
+}
+
+.create-goal-section .form-control:focus,
+.create-goal-section .form-select:focus {
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.create-goal-section .form-select option {
+    background-color: #0F172A;
+    color: #E2E8F0;
+}
+
+.create-goal-button {
+    background-color: #8B5CF6;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.create-goal-button:hover {
+    background-color: #7C3AED;
+    transform: translateY(-2px);
+}
+
+
+/* Active Goals */
+.active-goals {
+    margin-bottom: 30px;
+}
+
+.goals-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.goal-card {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+}
+
+.goal-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.goal-card-header h3 {
+    color: #E2E8F0;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.goal-category {
+    display: inline-block;
+    color: #A78BFA;
+    background-color: rgba(139, 92, 246, 0.15);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.goal-status {
+    color: #FBBF24;
+    background-color: rgba(251, 191, 36, 0.12);
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.goal-description {
+    color: #94A3B8;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+/* Goal Progress */
+.goal-progress-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #CBD5E1;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.goal-card .progress {
+    height: 9px;
+    background-color: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.goal-card .progress-bar {
+    background-color: #8B5CF6;
+    border-radius: 10px;
+}
+
+
+/* Goal Card Footer */
+.goal-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.goal-card-footer span {
+    color: #94A3B8;
+    font-size: 12px;
+}
+
+.complete-goal-button {
+    background-color: #334155;
+    color: #E2E8F0;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.complete-goal-button:hover {
+    background-color: #8B5CF6;
+    color: white;
+}
+
+
+/* Completed Goals */
+.completed-goals {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.empty-goals-message {
+    color: #94A3B8;
+    font-size: 14px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .goals-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .goals-header h1 {
+        font-size: 26px;
+    }
+
+    .goal-summary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-card-header {
+        flex-direction: column;
+    }
+
+    .goal-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .create-goal-section,
+    .goal-card,
+    .completed-goals {
+        padding: 18px;
+    }
+
+    .goal-summary-card {
+        padding: 20px;
+    }
+
+    .goal-progress-info {
+        font-size: 12px;
+    }
+
+}

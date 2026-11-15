@@ -1,0 +1,278 @@
+/* ========================================
+   PROGRESS PAGE
+======================================== */
+
+/* Progress Header */
+.progress-header {
+    margin-bottom: 30px;
+}
+
+.progress-header h1 {
+    color: #E2E8F0;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.progress-header p {
+    color: #94A3B8;
+    font-size: 15px;
+}
+
+
+/* Section Headings */
+.progress-statistics h2,
+.weekly-activity h2,
+.category-statistics h2,
+.session-history h2 {
+    color: #E2E8F0;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* Overall Statistics */
+.progress-statistics {
+    margin-bottom: 30px;
+}
+
+.progress-statistics-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.progress-stat-card {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+}
+
+.progress-stat-card h3 {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.progress-stat-card p {
+    color: #A78BFA;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* Weekly Activity */
+.weekly-activity {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.progress-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.progress-section-header h2 {
+    margin-bottom: 0;
+}
+
+.progress-section-header .form-select {
+    max-width: 160px;
+    background-color: #0F172A;
+    color: #E2E8F0;
+    border: 1px solid #334155;
+}
+
+.progress-section-header .form-select:focus {
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+.progress-section-header .form-select option {
+    background-color: #0F172A;
+    color: #E2E8F0;
+}
+
+
+/* Chart Placeholder */
+.activity-chart-container {
+    width: 100%;
+    min-height: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0F172A;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.chart-placeholder {
+    width: 100%;
+    min-height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px dashed #475569;
+    border-radius: 10px;
+}
+
+.chart-placeholder p {
+    color: #64748B;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* Category Statistics */
+.category-statistics {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: #0F172A;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.category-card h3 {
+    color: #E2E8F0;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.category-progress-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #94A3B8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.category-card .progress {
+    height: 9px;
+    background-color: #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.category-card .progress-bar {
+    background-color: #8B5CF6;
+    border-radius: 10px;
+}
+
+
+/* Recent Sessions */
+.session-history {
+    background-color: #1E293B;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.session-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.progress-table {
+    margin-bottom: 0;
+    min-width: 550px;
+    vertical-align: middle;
+}
+
+.progress-table th {
+    background-color: #0F172A;
+    color: #A78BFA;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.progress-table td {
+    background-color: #1E293B;
+    color: #CBD5E1;
+    font-size: 14px;
+    padding: 15px;
+    border-bottom: 1px solid #334155;
+}
+
+.progress-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .progress-statistics-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .progress-header h1 {
+        font-size: 26px;
+    }
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .weekly-activity,
+    .category-statistics,
+    .session-history {
+        padding: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .progress-statistics-container {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-stat-card {
+        padding: 20px;
+    }
+
+    .progress-section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .progress-section-header .form-select {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .activity-chart-container {
+        min-height: 220px;
+        padding: 12px;
+    }
+
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProgressHub | Goals</title>
+
+    <!-- Bootstrap CSS -->
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/goals.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">
+            <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
+        </a>
+
+        <div class="header-actions">
+
+            <img src="../assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+        </div>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="focus.html">Focus</a></li>
+                    <li><a href="goals.html" aria-current="page">Goals</a></li>
+                    <li><a href="progress.html">Progress</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Goals Header -->
+            <section class="goals-header">
+                <h1>My Goals</h1>
+                <p>Set meaningful goals, stay consistent and track your progress.</p>
+            </section>
+
+            <!-- Goal Summary -->
+            <section class="goal-summary">
+                <h2>Goal Overview</h2>
+
+                <div class="goal-summary-container">
+
+                    <article class="goal-summary-card">
+                        <h3>Total Goals</h3>
+                        <p id="total-goals">0</p>
+                    </article>
+
+                    <article class="goal-summary-card">
+                        <h3>Completed Goals</h3>
+                        <p id="completed-goals">0</p>
+                    </article>
+
+                    <article class="goal-summary-card">
+                        <h3>Active Goals</h3>
+                        <p id="active-goals">0</p>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Create Goal -->
+            <section class="create-goal-section">
+
+                <h2>Create a New Goal</h2>
+
+                <form id="goal-form">
+
+                    <div class="mb-3">
+                        <label for="goal-title" class="form-label">
+                            Goal Title
+                        </label>
+
+                        <input type="text" id="goal-title" class="form-control" placeholder="e.g. Learn JavaScript"
+                            maxlength="60" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="goal-category" class="form-label">
+                            Category
+                        </label>
+
+                        <select id="goal-category" class="form-select" required>
+                            <option value="">Choose a category</option>
+                            <option value="programming">Programming</option>
+                            <option value="language">Language Learning</option>
+                            <option value="reading">Reading</option>
+                            <option value="music">Music</option>
+                            <option value="fitness">Fitness</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="goal-target" class="form-label">
+                            Target (Hours)
+                        </label>
+
+                        <input type="number" id="goal-target" class="form-control" placeholder="e.g. 20" min="1"
+                            max="1000" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="goal-deadline" class="form-label">
+                            Deadline
+                        </label>
+
+                        <input type="date" id="goal-deadline" class="form-control" required>
+                    </div>
+
+                    <button type="submit" class="create-goal-button">
+                        Create Goal
+                    </button>
+
+                </form>
+
+            </section>
+
+            <!-- Active Goals -->
+            <section class="active-goals">
+
+                <h2>Active Goals</h2>
+
+                <div class="goals-container" id="goals-container">
+
+                    <article class="goal-card">
+
+                        <div class="goal-card-header">
+                            <div>
+                                <h3>Learn JavaScript</h3>
+                                <span class="goal-category">Programming</span>
+                            </div>
+
+                            <span class="goal-status">In Progress</span>
+                        </div>
+
+                        <p class="goal-description">
+                            Improve JavaScript skills by practicing every day.
+                        </p>
+
+                        <div class="goal-progress-info">
+                            <span>Progress</span>
+                            <span>5 / 20 Hours</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Learn JavaScript progress"
+                            aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 25%"></div>
+                        </div>
+
+                        <div class="goal-card-footer">
+                            <span>Deadline: December 30, 2026</span>
+
+                            <button type="button" class="complete-goal-button">
+                                Complete
+                            </button>
+                        </div>
+
+                    </article>
+
+                    <article class="goal-card">
+
+                        <div class="goal-card-header">
+                            <div>
+                                <h3>Improve English</h3>
+                                <span class="goal-category">Language Learning</span>
+                            </div>
+
+                            <span class="goal-status">In Progress</span>
+                        </div>
+
+                        <p class="goal-description">
+                            Practice English speaking and vocabulary regularly.
+                        </p>
+
+                        <div class="goal-progress-info">
+                            <span>Progress</span>
+                            <span>8 / 30 Hours</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Improve English progress"
+                            aria-valuenow="27" aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 27%"></div>
+                        </div>
+
+                        <div class="goal-card-footer">
+                            <span>Deadline: January 15, 2027</span>
+
+                            <button type="button" class="complete-goal-button">
+                                Complete
+                            </button>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Completed Goals -->
+            <section class="completed-goals">
+
+                <h2>Completed Goals</h2>
+
+                <div id="completed-goals-container">
+
+                    <p class="empty-goals-message">
+                        Your completed goals will appear here.
+                    </p>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 ProgressHub. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

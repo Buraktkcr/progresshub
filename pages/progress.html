@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProgressHub | Progress</title>
+
+
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/progress.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <a href="../index.html" class="logo">
+            <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
+        </a>
+
+        <div class="header-actions">
+            <button class="notification-button" type="button" aria-label="View notifications">
+                <img src="../assets/images/gemini-notification-svg.svg" alt="">
+            </button>
+
+            <img src="../assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+        </div>
+    </header>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="main-navigation" aria-label="Main navigation">
+                <ul>
+                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="focus.html">Focus</a></li>
+                    <li><a href="goals.html">Goals</a></li>
+                    <li><a href="progress.html" aria-current="page">Progress</a></li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+
+            <!-- Progress Header -->
+            <section class="progress-header">
+                <h1>My Progress</h1>
+                <p>Track your growth, celebrate your achievements and stay consistent.</p>
+            </section>
+
+            <!-- Progress Statistics -->
+            <section class="progress-statistics">
+
+                <h2>Overall Statistics</h2>
+
+                <div class="progress-statistics-container">
+
+                    <article class="progress-stat-card">
+                        <h3>Total Focus Time</h3>
+                        <p id="total-focus-time">0 hrs</p>
+                    </article>
+
+                    <article class="progress-stat-card">
+                        <h3>Completed Sessions</h3>
+                        <p id="total-sessions">0</p>
+                    </article>
+
+                    <article class="progress-stat-card">
+                        <h3>Current Streak</h3>
+                        <p id="current-streak">0 Days</p>
+                    </article>
+
+                    <article class="progress-stat-card">
+                        <h3>Completed Goals</h3>
+                        <p id="total-completed-goals">0</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Weekly Activity -->
+            <section class="weekly-activity">
+
+                <div class="progress-section-header">
+                    <h2>Weekly Activity</h2>
+
+                    <select id="activity-period" class="form-select">
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                </div>
+
+                <div class="activity-chart-container">
+
+                    <div class="chart-placeholder" id="activity-chart">
+                        <p>Your activity chart will appear here.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Category Statistics -->
+            <section class="category-statistics">
+
+                <h2>Focus by Category</h2>
+
+                <div class="category-container">
+
+                    <article class="category-card">
+                        <h3>Programming</h3>
+                        <div class="category-progress-info">
+                            <span>8 Hours</span>
+                            <span>40%</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Programming progress" aria-valuenow="40"
+                            aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 40%"></div>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Language Learning</h3>
+                        <div class="category-progress-info">
+                            <span>5 Hours</span>
+                            <span>25%</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Language learning progress"
+                            aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 25%"></div>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Reading</h3>
+                        <div class="category-progress-info">
+                            <span>4 Hours</span>
+                            <span>20%</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Reading progress" aria-valuenow="20"
+                            aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 20%"></div>
+                        </div>
+                    </article>
+
+                    <article class="category-card">
+                        <h3>Music</h3>
+                        <div class="category-progress-info">
+                            <span>3 Hours</span>
+                            <span>15%</span>
+                        </div>
+
+                        <div class="progress" role="progressbar" aria-label="Music progress" aria-valuenow="15"
+                            aria-valuemin="0" aria-valuemax="100">
+
+                            <div class="progress-bar" style="width: 15%"></div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Recent Sessions -->
+            <section class="session-history">
+
+                <h2>Recent Sessions</h2>
+
+                <div class="session-table-container">
+
+                    <table class="table progress-table">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Activity</th>
+                                <th scope="col">Category</th>
+                                <th scope="col">Duration</th>
+                                <th scope="col">Date</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="session-history-body">
+
+                            <tr>
+                                <td>Learning JavaScript</td>
+                                <td>Programming</td>
+                                <td>45 min</td>
+                                <td>November 14, 2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>English Vocabulary</td>
+                                <td>Language</td>
+                                <td>30 min</td>
+                                <td>November 13, 2026</td>
+                            </tr>
+
+                            <tr>
+                                <td>Reading Atomic Habits</td>
+                                <td>Reading</td>
+                                <td>25 min</td>
+                                <td>November 12, 2026</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 ProgressHub. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
