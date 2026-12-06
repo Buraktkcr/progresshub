@@ -537,3 +537,19 @@ body {
     }
 
 }
+
+#sound-player-container {
+    margin-top: 20px;
+    display: none;
+}
+
+#sound-player-container.active {
+    display: block;
+}
+
+#sound-player {
+    width: 300px;
+    max-width: 100%;
+    border: none;
+    border-radius: 12px;
+}

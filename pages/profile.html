@@ -7,38 +7,47 @@
 
     <title>ProgressHub | Profile</title>
 
-
-
-    <!-- Custom CSS -->
+    <!-- Bootstrap ve özel CSS dosyalarının bağlanması -->
     <link rel="stylesheet" href="../css/home.css">
     <link rel="stylesheet" href="../css/profile.css">
 </head>
 
 <body>
 
-    <!-- Header -->
+    <!-- Üst navigasyon alanının oluşturulması -->
     <header class="site-header">
-        <a href="../index.html" class="logo">
+
+        <!-- Logo ve Dashboard bağlantısının eklenmesi -->
+        <a href="index.html" class="logo">
             <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
         </a>
 
+        <!-- Bildirim, profil fotoğrafı ve çıkış butonunun eklenmesi -->
         <div class="header-actions">
+
             <button class="notification-button" type="button" aria-label="View notifications">
                 <img src="../assets/images/gemini-notification-svg.svg" alt="">
             </button>
 
             <img src="../assets/images/gemini-avatar-svg.svg" alt="User Avatar" class="avatar">
+
+            <button type="button" id="logout-button">
+                Logout
+            </button>
+
         </div>
+
     </header>
 
-    <!-- Dashboard Layout -->
+    <!-- Sidebar ve ana içerik alanını kapsayan Dashboard yapısının oluşturulması -->
     <div class="dashboard">
 
-        <!-- Sidebar -->
+        <!-- Sayfalar arası geçiş için Sidebar navigasyonunun oluşturulması -->
         <aside class="sidebar">
+
             <nav class="main-navigation" aria-label="Main navigation">
                 <ul>
-                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="index.html">Dashboard</a></li>
                     <li><a href="focus.html">Focus</a></li>
                     <li><a href="goals.html">Goals</a></li>
                     <li><a href="progress.html">Progress</a></li>
@@ -46,18 +55,19 @@
                     <li><a href="profile.html" aria-current="page">Profile</a></li>
                 </ul>
             </nav>
+
         </aside>
 
-        <!-- Main Content -->
+        <!-- Profile sayfasının ana içerik alanının oluşturulması -->
         <main class="dashboard-main">
 
-            <!-- Profile Header -->
+            <!-- Profil sayfası başlığının eklenmesi -->
             <section class="profile-header">
                 <h1>My Profile</h1>
                 <p>Manage your profile and showcase your personal growth.</p>
             </section>
 
-            <!-- Profile Information -->
+            <!-- Kullanıcı profil bilgilerinin gösterilmesi -->
             <section class="profile-information">
 
                 <div class="profile-cover"></div>
@@ -67,20 +77,24 @@
                     <img src="../assets/images/gemini-avatar-svg.svg" alt="User profile picture" class="profile-avatar">
 
                     <div class="profile-user-info">
+
                         <h2 id="profile-name">Burak</h2>
+
                         <p id="profile-bio">
                             Learning, growing and improving every day.
                         </p>
+
                         <span class="profile-join-date">
                             Member since 2026
                         </span>
+
                     </div>
 
                 </div>
 
             </section>
 
-            <!-- Profile Statistics -->
+            <!-- Kullanıcının istatistik bilgilerinin gösterilmesi -->
             <section class="profile-statistics">
 
                 <h2>My Statistics</h2>
@@ -106,7 +120,7 @@
 
             </section>
 
-            <!-- Interests -->
+            <!-- Kullanıcının ilgi alanlarının gösterilmesi -->
             <section class="profile-interests">
 
                 <h2>My Interests</h2>
@@ -121,7 +135,7 @@
 
             </section>
 
-            <!-- Personal Goals -->
+            <!-- Kullanıcının kişisel hedeflerinin listelenmesi -->
             <section class="profile-goals">
 
                 <h2>Personal Goals</h2>
@@ -135,39 +149,49 @@
 
             </section>
 
-            <!-- Edit Profile -->
+            <!-- Profil bilgilerinin düzenlenmesi için formun oluşturulması -->
             <section class="edit-profile-section">
 
                 <h2>Edit Profile</h2>
 
                 <form id="profile-form">
 
+                    <!-- Kullanıcı adı giriş alanının eklenmesi -->
                     <div class="mb-3">
+
                         <label for="username" class="form-label">
                             Username
                         </label>
 
                         <input type="text" id="username" class="form-control" value="Burak" maxlength="30" required>
+
                     </div>
 
+                    <!-- Kullanıcı biyografisi giriş alanının eklenmesi -->
                     <div class="mb-3">
+
                         <label for="user-bio" class="form-label">
                             About Me
                         </label>
 
                         <textarea id="user-bio" class="form-control" rows="3" maxlength="200"
                             placeholder="Tell us something about yourself...">Learning, growing and improving every day.</textarea>
+
                     </div>
 
+                    <!-- Kullanıcı ilgi alanları giriş alanının eklenmesi -->
                     <div class="mb-3">
+
                         <label for="user-interests" class="form-label">
                             Interests
                         </label>
 
                         <input type="text" id="user-interests" class="form-control"
                             placeholder="e.g. Programming, Music, Reading">
+
                     </div>
 
+                    <!-- Profil değişikliklerinin kaydedilmesi için butonun eklenmesi -->
                     <button type="submit" class="save-profile-button">
                         Save Changes
                     </button>
@@ -177,12 +201,19 @@
             </section>
 
         </main>
+
     </div>
 
-    <!-- Footer -->
+    <!-- Sayfa alt bilgisinin oluşturulması -->
     <footer class="site-footer">
         <p>&copy; 2026 ProgressHub. All rights reserved.</p>
     </footer>
+
+    <!-- Kullanıcı oturumunun kontrol edilmesi ve Logout işleminin yönetilmesi -->
+    <script src="../js/auth.js"></script>
+
+    <!-- Profil bilgilerinin yüklenmesi ve düzenlenmesi işlemlerinin yönetilmesi -->
+    <script src="../js/profile.js"></script>
 
 </body>
 

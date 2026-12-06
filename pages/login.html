@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ProgressHub | Login</title>
+
+    <link rel="stylesheet" href=../css/home.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <section class="auth-card">
+
+            <!-- ProgressHub logosunun gösterilmesi -->
+            <a href="index.html" class="auth-logo">
+                <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
+            </a>
+
+            <!-- Giriş sayfası başlığının gösterilmesi -->
+            <div class="auth-header">
+                <h1>Welcome Back!</h1>
+                <p>Continue your personal growth journey.</p>
+            </div>
+
+            <!-- Kullanıcı giriş formunun oluşturulması -->
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" placeholder="Enter your password" required>
+                </div>
+
+                <!-- Giriş işlemi sonucunda mesaj gösterilmesi -->
+                <p id="login-message" class="form-message"></p>
+
+                <button type="submit" class="auth-button">
+                    Log In
+                </button>
+
+            </form>
+
+            <!-- Kayıt sayfasına yönlendirme bağlantısı -->
+            <p class="auth-footer">
+                Don't have an account?
+                <a href="signup.html">Sign Up</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Login JavaScript dosyasının bağlanması -->
+    <script src="../js/login.js"></script>
+
+</body>
+
+</html>

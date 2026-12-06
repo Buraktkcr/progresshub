@@ -19,7 +19,7 @@
 
     <!-- Header -->
     <header class="site-header">
-        <a href="../index.html" class="logo">
+        <a href="index.html" class="logo">
             <img src="../assets/images/gemini-svg (1).svg" alt="ProgressHub Logo">
         </a>
 
@@ -39,7 +39,7 @@
         <aside class="sidebar">
             <nav class="main-navigation" aria-label="Main navigation">
                 <ul>
-                    <li><a href="../index.html">Dashboard</a></li>
+                    <li><a href="index.html">Dashboard</a></li>
                     <li><a href="focus.html">Focus</a></li>
                     <li><a href="goals.html">Goals</a></li>
                     <li><a href="progress.html">Progress</a></li>
@@ -74,11 +74,38 @@
                             required></textarea>
 
                     </div>
+                    <div class="post-details">
+
+                        <div>
+                            <label for="post-category">Category</label>
+                            <select id="post-category" class="form-select">
+                                <option value="Programming">Programming</option>
+                                <option value="Reading">Reading</option>
+                                <option value="Language Learning">Language Learning</option>
+                                <option value="Fitness">Fitness</option>
+                                <option value="Music">Music</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="post-activity">Activity</label>
+                            <input type="text" id="post-activity" class="form-control"
+                                placeholder="What did you work on?" required>
+                        </div>
+
+                        <div>
+                            <label for="post-duration">Duration (minutes)</label>
+                            <input type="number" id="post-duration" class="form-control" placeholder="e.g. 60" min="1"
+                                max="1440" required>
+                        </div>
+
+                    </div>
 
                     <div class="post-form-footer">
 
-                        <span class="character-limit">
-                            Maximum 500 characters
+                        <span class="character-limit" id="character-count">
+                            0 / 500 characters
                         </span>
 
                         <button type="submit" class="publish-button">
@@ -247,7 +274,7 @@
     <footer class="site-footer">
         <p>&copy; 2026 ProgressHub. All rights reserved.</p>
     </footer>
-    <script src="../js/main.js"></script>
+    <script src="../js/community.js"></script>
 </body>
 
 </html>
