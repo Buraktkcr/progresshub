@@ -38,8 +38,9 @@ Ad Soyad: Burak Tikicieri
 
 Üniversite: İstanbul Gelişim Üniversitesi
 
-Ders: OYG103 – JavaScript Uygulamaları
 
 🚀 Projenin Durumu
 
 Proje, JavaScript Uygulamaları dersi kapsamında geliştirilmektedir. Özellikler geliştirme sürecinde aşamalı olarak eklenecektir.
+
+progresshubb.netlify.app
