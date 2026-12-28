@@ -43,4 +43,4 @@ Ad Soyad: Burak Tikicieri
 
 Proje, JavaScript Uygulamaları dersi kapsamında geliştirilmektedir. Özellikler geliştirme sürecinde aşamalı olarak eklenecektir.
 
-progresshubb.netlify.app
+[progresshubb.netlify.app](https://progresshubb.netlify.app)
